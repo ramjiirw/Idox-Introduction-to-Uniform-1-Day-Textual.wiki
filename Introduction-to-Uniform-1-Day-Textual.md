@@ -1,6 +1,6 @@
 **Training - Uniform Train**
 
-Ensure that all delegates can access Uniform Train
+_Ensure that all delegates can access Uniform Train_
 
 **Introduction to Uniform 1 Day Textual Course Profile**
 
