@@ -1,4 +1,4 @@
-**Training - Uniform Train**
+**Uniform Train**
 
 _Ensure that all delegates can access Uniform Train_
 
