@@ -6,4 +6,4 @@ _When searching in Uniform you can use some simple commands to help you find thi
 
 ![image](https://github.com/ramjiirw/Uniform-Introduction-1-Day-Textual/assets/160412030/5490dc6d-71cc-40ee-8d36-36ac1bd36fc9)
 
-_Remember.... to clear your screen before trying these!_
+_Remember.... clear your screen each time before trying these!_
